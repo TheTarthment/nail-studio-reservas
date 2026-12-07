@@ -6,7 +6,7 @@
 
 Aplicación web para un estudio de manicure: las clientas **agendan su hora online** y la dueña **administra su agenda y sus finanzas** desde un solo lugar. *Nail Studio* es una marca ficticia creada para este proyecto.
 
-> 🔗 **Demo:** _(link de Vercel)_
+> 🔗 **Demo:** https://nail-studio-reservas.vercel.app
 > 👀 Para ver el panel de administración sin cuenta, usa el botón **"Ver el panel de administración"** del aviso superior: carga datos de ejemplo que no se guardan.
 
 <!-- Capturas: página de reservas, panel admin y reporte de caja -->
