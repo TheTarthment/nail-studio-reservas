@@ -327,11 +327,11 @@ export default function AdminPage() {
             { icono: <TrendingUp size={18} />, valor: pesos(totalIngresos), etiqueta: 'Ventas del mes' },
             { icono: <Wallet size={18} />, valor: pesos(gananciaNeta), etiqueta: 'Ganancia líquida' },
           ].map(k => (
-            <div key={k.etiqueta} className={`${tarjeta} p-4 flex items-center gap-3`}>
-              <div className="w-10 h-10 rounded-xl bg-rose-400/10 text-rose-300 flex items-center justify-center shrink-0">{k.icono}</div>
+            <div key={k.etiqueta} className={`${tarjeta} p-3 sm:p-4 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3`}>
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-rose-400/10 text-rose-300 flex items-center justify-center shrink-0">{k.icono}</div>
               <div className="min-w-0">
-                <p className="text-lg sm:text-xl font-semibold truncate">{k.valor}</p>
-                <p className="text-xs text-neutral-400 truncate">{k.etiqueta}</p>
+                <p className="text-lg sm:text-xl font-semibold leading-tight">{k.valor}</p>
+                <p className="text-xs text-neutral-400 leading-snug">{k.etiqueta}</p>
               </div>
             </div>
           ))}
