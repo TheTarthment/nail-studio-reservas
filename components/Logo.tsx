@@ -1,6 +1,6 @@
 import { NEGOCIO } from '@/lib/config';
 
-// Logo de la marca: ícono + nombre. El nombre sale de NEXT_PUBLIC_NEGOCIO_NOMBRE.
+// Logo de la marca: ícono + nombre. El nombre sale de NEXT_PUBLIC_NOMBRE_NEGOCIO.
 export default function Logo({ subtitulo, tamano = 40 }: { subtitulo?: string; tamano?: number }) {
   return (
     <div className="flex items-center gap-3">

@@ -72,7 +72,7 @@ supabase/schema.sql     # Tablas, políticas RLS, funciones y datos iniciales
 
 1. Prepara Supabase (pasos 1 y 2 de la sección siguiente).
 2. En [vercel.com/new](https://vercel.com/new) importa este repositorio.
-3. En **Environment Variables** agrega las variables de `.env.example` (como mínimo `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_KEY` y `NEXT_PUBLIC_NEGOCIO_NOMBRE`).
+3. En **Environment Variables** agrega las variables de `.env.example` (como mínimo `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_KEY` y `NEXT_PUBLIC_NOMBRE_NEGOCIO`).
 4. Pulsa **Deploy**.
 
 ## Cómo correrlo localmente

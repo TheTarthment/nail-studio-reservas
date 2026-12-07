@@ -2,7 +2,7 @@
 // Los valores se pueden cambiar con variables de entorno (ver .env.example)
 // sin tocar el código.
 
-export const NEGOCIO = process.env.NEXT_PUBLIC_NEGOCIO_NOMBRE || 'Nail Studio';
+export const NEGOCIO = process.env.NEXT_PUBLIC_NOMBRE_NEGOCIO || 'Nail Studio';
 
 export const ZONA_HORARIA = 'America/Santiago';
 
