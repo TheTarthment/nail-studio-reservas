@@ -7,6 +7,7 @@ import { COSTO_FIJO_MENSUAL, HORARIOS_BASE, MODO_DEMO, NEGOCIO } from '@/lib/con
 import { ahoraEnChile, fechaLarga, yaPaso } from '@/lib/fechas';
 import { SERVICIOS_DEMO, citasDemo } from '@/lib/demo';
 import type { Cita, Servicio } from '@/lib/types';
+import Logo from '@/components/Logo';
 import {
   Trash2, Plus, Lock, DollarSign, LogOut, Calendar, MessageCircle, Download,
   TrendingUp, TrendingDown, AlertTriangle, Eye, EyeOff, LockOpen, Sparkles, Wallet, Users,
@@ -281,10 +282,9 @@ export default function AdminPage() {
       <div className="min-h-screen bg-neutral-950 flex items-center justify-center p-4 bg-[radial-gradient(ellipse_at_top,rgba(244,114,182,0.12),transparent_60%)]">
         <form onSubmit={entrar} className={`${tarjeta} p-8 w-full max-w-md space-y-4`}>
           <div className="text-center mb-4">
-            <div className="mx-auto mb-4 w-12 h-12 rounded-2xl bg-gradient-to-br from-rose-400 to-fuchsia-500 flex items-center justify-center shadow-lg shadow-rose-500/30">
-              <Lock className="w-5 h-5 text-white" />
-            </div>
-            <h1 className="text-2xl font-semibold text-white">Panel de {NEGOCIO}</h1>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/marca.svg" alt="" width={56} height={56} className="mx-auto mb-4 drop-shadow-[0_6px_16px_rgba(232,121,249,0.35)]" />
+            <h1 className="font-marca text-2xl font-semibold text-white">Panel de {NEGOCIO}</h1>
             <p className="text-sm text-neutral-400 mt-1">Ingresa con tu cuenta de administración</p>
           </div>
           <input type="email" required autoComplete="username" placeholder="Correo" className={campo}
@@ -315,15 +315,7 @@ export default function AdminPage() {
       )}
       <div className="max-w-7xl mx-auto p-4 sm:p-6">
         <header className="flex justify-between items-center mb-6 bg-neutral-900/60 p-4 rounded-2xl border border-white/5 sticky top-2 z-50 backdrop-blur-md">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-rose-400 to-fuchsia-500 flex items-center justify-center shadow-lg shadow-rose-500/30">
-              <Lock className="w-5 h-5 text-white" />
-            </div>
-            <div>
-              <h1 className="text-lg font-semibold leading-tight">Panel de administración</h1>
-              <p className="text-xs text-neutral-400">{NEGOCIO}</p>
-            </div>
-          </div>
+          <Logo subtitulo="Panel de administración" />
           <button onClick={salir} className="text-neutral-400 hover:text-rose-300 px-3 py-2 rounded-lg flex items-center gap-2 text-sm"><LogOut size={16} /> Salir</button>
         </header>
 

@@ -1,15 +1,19 @@
-# 💅 Sistema de Reservas para Estudio de Uñas
+<p align="center">
+  <img src="public/logo.svg" alt="Nail Studio" width="320">
+</p>
 
-Aplicación web para que las clientas de un estudio de manicure **agenden su hora online** y la dueña **administre su agenda y sus finanzas** desde un solo lugar.
+# Nail Studio · Sistema de reservas
 
-> 🔗 **Demo:** _(link de Vercel)_ — es un sitio de demostración con un negocio ficticio.
+Aplicación web para un estudio de manicure: las clientas **agendan su hora online** y la dueña **administra su agenda y sus finanzas** desde un solo lugar. *Nail Studio* es una marca ficticia creada para este proyecto.
+
+> 🔗 **Demo:** _(link de Vercel)_
 > 👀 Para ver el panel de administración sin cuenta, usa el botón **"Ver el panel de administración"** del aviso superior: carga datos de ejemplo que no se guardan.
 
 <!-- Capturas: página de reservas, panel admin y reporte de caja -->
 
 ## El problema
 
-El estudio agendaba por WhatsApp y llevaba las cuentas en un Excel a mano: horas que se cruzaban, clientas que no recibían confirmación y ninguna visibilidad real de cuánto se ganaba al mes después de gastos.
+Muchos estudios pequeños agendan por WhatsApp y llevan las cuentas a mano en un Excel: horas que se cruzan, clientas que no reciben confirmación y ninguna visibilidad real de cuánto se gana al mes después de gastos.
 
 ## La solución
 

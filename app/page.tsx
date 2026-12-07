@@ -5,7 +5,8 @@ import { supabase } from '@/lib/supabase';
 import { NEGOCIO, DIAS_MAXIMOS_RESERVA, DURACION_SERVICIO_HORAS, MODO_DEMO } from '@/lib/config';
 import { ahoraEnChile, calcularHorasLibres, fechaLarga, sumarDias } from '@/lib/fechas';
 import type { MiCita, Ocupacion, Servicio } from '@/lib/types';
-import { Calendar, User, Sparkles, Trash2, Phone, CheckCircle, Clock, Mail, Shield, MailCheck, CalendarX } from 'lucide-react';
+import Logo from '@/components/Logo';
+import { Calendar, User, Trash2, Phone, CheckCircle, Clock, Mail, Shield, MailCheck, CalendarX } from 'lucide-react';
 
 // Los códigos de las reservas se guardan en este navegador
 const CLAVE_LOCAL = 'mis_reservas_tokens';
@@ -191,15 +192,7 @@ export default function Home() {
       {/* HEADER */}
       <header className="border-b border-white/5 bg-neutral-950/60 sticky top-0 z-50 backdrop-blur-md">
         <div className="max-w-6xl mx-auto px-4 py-3.5 flex justify-between items-center">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-rose-400 to-fuchsia-500 flex items-center justify-center shadow-lg shadow-rose-500/30">
-              <Sparkles className="w-5 h-5 text-white" />
-            </div>
-            <div>
-              <p className="text-base font-semibold text-white leading-tight">{NEGOCIO}</p>
-              <p className="text-xs text-neutral-400">Reserva online</p>
-            </div>
-          </div>
+          <Logo subtitulo="Reserva online" />
           <Link href="/admin" className="text-xs flex items-center gap-1.5 text-neutral-500 hover:text-rose-300 transition-colors">
             <Shield size={14} /> Administración
           </Link>
@@ -208,7 +201,7 @@ export default function Home() {
 
       {/* HERO */}
       <section className="max-w-6xl mx-auto px-4 pt-10 pb-6 sm:pt-14">
-        <h1 className="text-3xl sm:text-5xl font-semibold tracking-tight text-white max-w-2xl leading-[1.1]">
+        <h1 className="font-marca text-4xl sm:text-6xl font-medium tracking-tight text-white max-w-2xl leading-[1.1]">
           Agenda tu hora en <span className="bg-gradient-to-r from-rose-300 to-fuchsia-400 bg-clip-text text-transparent">{NEGOCIO}</span>
         </h1>
         <p className="mt-3 text-neutral-400 max-w-xl">Elige tu servicio, la fecha y la hora que te acomoden. Recibes la confirmación al instante y puedes cancelar desde aquí mismo.</p>

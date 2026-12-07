@@ -24,7 +24,7 @@ function plantilla(tipo: 'confirmacion' | 'cancelacion', c: DatosCita): { asunto
   const intro = esConfirmacion
     ? '¡Tu cita quedó agendada! Estos son los detalles:'
     : 'Tu cita fue cancelada y el horario quedó libre. Estos eran los detalles:';
-  const colorCabecera = esConfirmacion ? '#000' : '#7f1d1d';
+  const colorCabecera = esConfirmacion ? 'linear-gradient(135deg, #fb7185, #e879f9 55%, #a78bfa)' : '#7f1d1d';
 
   const contacto = [
     DIRECCION && `📍 <strong>Dirección:</strong> ${escapar(DIRECCION)}`,
@@ -33,7 +33,7 @@ function plantilla(tipo: 'confirmacion' | 'cancelacion', c: DatosCita): { asunto
 
   const html = `
   <div style="font-family: Arial, sans-serif; color: #333; max-width: 600px; margin: 0 auto; border: 1px solid #ddd; border-radius: 8px; overflow: hidden;">
-    <div style="background-color: ${colorCabecera}; padding: 20px; text-align: center;">
+    <div style="background: ${colorCabecera}; padding: 20px; text-align: center;">
       <h1 style="color: #fff; margin: 0;">${titulo}</h1>
     </div>
     <div style="padding: 20px;">
