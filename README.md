@@ -2,8 +2,10 @@
 
 Aplicación web para que las clientas de un estudio de manicure **agenden su hora online** y la dueña **administre su agenda y sus finanzas** desde un solo lugar.
 
-> 🔗 **Demo:** _(pega aquí el link de Vercel)_  
-> 📸 _(agrega aquí 2–3 capturas: página de reservas, panel admin y reporte de caja)_
+> 🔗 **Demo:** _(link de Vercel)_ — es un sitio de demostración con un negocio ficticio.
+> 👀 Para ver el panel de administración sin cuenta, usa el botón **"Ver el panel de administración"** del aviso superior: carga datos de ejemplo que no se guardan.
+
+<!-- Capturas: página de reservas, panel admin y reporte de caja -->
 
 ## El problema
 
@@ -12,7 +14,7 @@ El estudio agendaba por WhatsApp y llevaba las cuentas en un Excel a mano: horas
 ## La solución
 
 ### Para las clientas
-- Reserva en 3 pasos: datos → fecha/hora → servicio con precio visible.
+- Reserva en 3 pasos: servicio (tarjetas con precio) → fecha y hora (solo horas libres) → datos.
 - **Disponibilidad inteligente:** cada servicio dura 2 horas y solo se ofrecen horarios que no chocan con otras citas o bloqueos.
 - Correo automático de **confirmación** y de **cancelación**.
 - "Mis citas": ve y cancela sus próximas reservas desde el mismo dispositivo, sin crear cuenta.
@@ -22,7 +24,11 @@ El estudio agendaba por WhatsApp y llevaba las cuentas en un Excel a mano: horas
 - Gestión de servicios con **precio de venta y costo de insumos**.
 - Bloqueo de horas sueltas o días completos.
 - **Caja mensual:** ventas, gastos fijos + variables y ganancia líquida.
+- Resumen con citas de hoy, pendientes, ventas y ganancia del mes, más un gráfico de **ventas por servicio**.
 - Exportación a **Excel** con una hoja de resumen y una hoja por servicio.
+
+### Modo portafolio
+- Con `NEXT_PUBLIC_MODO_DEMO=true` el sitio muestra un aviso de demostración y permite recorrer el panel de administración con datos de ejemplo generados a partir de la fecha actual, sin iniciar sesión y sin tocar la base de datos.
 
 ## Stack
 
@@ -58,6 +64,13 @@ lib/
 supabase/schema.sql     # Tablas, políticas RLS, funciones y datos iniciales
 ```
 
+## Publicarlo en Vercel
+
+1. Prepara Supabase (pasos 1 y 2 de la sección siguiente).
+2. En [vercel.com/new](https://vercel.com/new) importa este repositorio.
+3. En **Environment Variables** agrega las variables de `.env.example` (como mínimo `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_KEY` y `NEXT_PUBLIC_NEGOCIO_NOMBRE`).
+4. Pulsa **Deploy**.
+
 ## Cómo correrlo localmente
 
 1. Crea un proyecto gratis en [supabase.com](https://supabase.com) y ejecuta `supabase/schema.sql` en el **SQL Editor** (cambia antes el correo de admin).
@@ -72,4 +85,4 @@ supabase/schema.sql     # Tablas, políticas RLS, funciones y datos iniciales
 
 ## Autor
 
-**Martín** — _(tu LinkedIn / GitHub / portafolio)_
+**Martín Castro** — Diseñador web · [GitHub](https://github.com/TheTarthment)

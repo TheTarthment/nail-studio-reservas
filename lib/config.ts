@@ -21,3 +21,7 @@ export const DIAS_MAXIMOS_RESERVA = 90;
 
 // Gasto fijo mensual (luz, arriendo, etc.) para el cálculo de ganancias
 export const COSTO_FIJO_MENSUAL = Number(process.env.NEXT_PUBLIC_COSTO_FIJO_MENSUAL ?? 30000) || 0;
+
+// Modo portafolio: muestra un aviso de demostración y permite ver el panel
+// de administración con datos de ejemplo (sin login y sin tocar la base de datos).
+export const MODO_DEMO = process.env.NEXT_PUBLIC_MODO_DEMO === 'true';
